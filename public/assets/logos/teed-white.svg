@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- T -->
+  <path fill="#F5F5F3" d="M16 74 H54 V86 H41 V126 H29 V86 H16 Z"/>
+  <!-- Mirrored E (Ǝ) -->
+  <path fill="#F5F5F3" d="M60 74 H94 V126 H60 V114 H82 V105 H64 V95 H82 V86 H60 Z"/>
+  <!-- E -->
+  <path fill="#F5F5F3" d="M102 74 H136 V86 H114 V95 H132 V105 H114 V114 H136 V126 H102 Z"/>
+  <!-- D with semi-circular counter -->
+  <path fill="#F5F5F3" fill-rule="evenodd" d="M144 74 H164 C178 74, 186 85, 186 100 C186 115, 178 126, 164 126 H144 Z M156 86 V114 H163 C170 114, 174 108, 174 100 C174 92, 170 86, 163 86 Z"/>
+</svg>
